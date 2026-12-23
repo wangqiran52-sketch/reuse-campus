@@ -1,9 +1,15 @@
 # Reuse Campus
 
-English-language Kyoto University student marketplace prototype.
+The current website is available at:
 
-The published index.html bundles the stylesheet, scripts, all 18 product photographs, and both campus covers so no image folder or third-party image host is needed at runtime. Google Fonts is optional; system font fallbacks are included.
+**[Open Reuse Campus](https://reuse-campus-wangqiran.fragrantostrich8.chatgpt.site/)**
 
-Accounts and listings are stored in this browser only. Student identity is self-declared; this is an independent student prototype.
+This repository keeps the original GitHub Pages address working by redirecting visitors to the current shared marketplace:
 
-Original editable source: https://github.com/wangqiran52-sketch/my-site
+https://wangqiran52-sketch.github.io/reuse-campus/
+
+The new website provides shared listings, campus filters, detailed item specifications, photo uploads, listing status management and pickup requests. Visitors can browse without an account. Student email registration requires the website's email delivery service to be configured before it can send real verification codes.
+
+Older prototype files remain available in this repository's commit history.
+
+Independent student project. Not affiliated with Kyoto University.
